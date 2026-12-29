@@ -1,0 +1,11 @@
+
+{
+  "id": "./",
+  "name": "Aplikasi Pertamaku",
+  "short_name": "Aplikasi",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#101827",
+  "theme_color": "#2563eb"
+}
